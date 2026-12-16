@@ -18,6 +18,7 @@ HTML, CSS, JavaScript (ES modules, Fetch API, Web Components), Node.js and Expre
 
 1. Start the server:
    ```
+   cd .\retail-transaction-dashboard\
    cd server
    npm install
    node server.js
